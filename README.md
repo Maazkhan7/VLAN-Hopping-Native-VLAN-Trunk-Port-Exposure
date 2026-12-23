@@ -431,6 +431,22 @@ show running-config interface fa0/24
 
 ---
 
+## 📸 Screenshots
+
+**VLAN and trunk verification**
+
+![VLAN and trunk verification](01-vlan-and-trunk-verification.png)
+
+**PC1 ping PC0**
+
+![PC1 ping PC0](02-pc1-ping-pc0.png)
+
+**PC0 ping PC1**
+
+![PC0 ping PC1](03-pc0-ping-pc1.png)
+
+---
+
 ## 👤 Author
 
 <div align="center">
